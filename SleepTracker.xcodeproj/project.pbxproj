@@ -1,0 +1,255 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+		5EE900000000000000000001 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SleepTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5EE900000000000000000002 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SleepTrackerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5EE900000000000000000003 = {isa = PBXFileSystemSynchronizedRootGroup; path = SleepTracker; sourceTree = "<group>"; };
+		5EE900000000000000000004 = {isa = PBXFileSystemSynchronizedRootGroup; path = SleepTrackerTests; sourceTree = "<group>"; };
+		5EE900000000000000000005 = {isa = PBXGroup; children = (5EE900000000000000000003, 5EE900000000000000000004, 5EE900000000000000000006, ); sourceTree = "<group>"; };
+		5EE900000000000000000006 = {isa = PBXGroup; children = (5EE900000000000000000001, 5EE900000000000000000002, ); name = Products; sourceTree = "<group>"; };
+		5EE900000000000000000010 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5EE900000000000000000020 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5EE900000000000000000011 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5EE900000000000000000021 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5EE900000000000000000012 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5EE900000000000000000022 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5EE900000000000000000030 /* SleepTracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5EE900000000000000000040;
+			buildPhases = (
+				5EE900000000000000000010,
+				5EE900000000000000000011,
+				5EE900000000000000000012,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				5EE900000000000000000003,
+			);
+			name = SleepTracker;
+			productName = SleepTracker;
+			productReference = 5EE900000000000000000001;
+			productType = "com.apple.product-type.application";
+		};
+		5EE900000000000000000031 /* SleepTrackerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5EE900000000000000000041;
+			buildPhases = (
+				5EE900000000000000000020,
+				5EE900000000000000000021,
+				5EE900000000000000000022,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5EE900000000000000000050,
+			);
+			fileSystemSynchronizedGroups = (
+				5EE900000000000000000004,
+			);
+			name = SleepTrackerTests;
+			productName = SleepTrackerTests;
+			productReference = 5EE900000000000000000002;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		5EE900000000000000000050 = {isa = PBXTargetDependency; target = 5EE900000000000000000030; targetProxy = 5EE900000000000000000051; };
+		5EE900000000000000000051 = {isa = PBXContainerItemProxy; containerPortal = 5EE900000000000000000060; proxyType = 1; remoteGlobalIDString = 5EE900000000000000000030; remoteInfo = SleepTracker; };
+		5EE900000000000000000060 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					5EE900000000000000000031 = { TestTargetID = 5EE900000000000000000030; };
+				};
+			};
+			buildConfigurationList = 5EE900000000000000000042;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base, );
+			mainGroup = 5EE900000000000000000005;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5EE900000000000000000006;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (5EE900000000000000000030, 5EE900000000000000000031, );
+		};
+		5EE900000000000000000070 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 1.0;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				INFOPLIST_FILE = Config/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Sleep;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Detects snoring and keeps tracking while your phone is locked. Sound is never recorded.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.noahruiz416.free-sleep-tracker";
+			};
+			name = Debug;
+		};
+		5EE900000000000000000071 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 1.0;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				INFOPLIST_FILE = Config/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Sleep;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Detects snoring and keeps tracking while your phone is locked. Sound is never recorded.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.noahruiz416.free-sleep-tracker";
+			};
+			name = Release;
+		};
+		5EE900000000000000000040 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5EE900000000000000000070,
+				5EE900000000000000000071,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5EE900000000000000000072 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 1.0;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.noahruiz416.free-sleep-tracker.tests";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SleepTracker.app/SleepTracker";
+			};
+			name = Debug;
+		};
+		5EE900000000000000000073 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 1.0;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.noahruiz416.free-sleep-tracker.tests";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SleepTracker.app/SleepTracker";
+			};
+			name = Release;
+		};
+		5EE900000000000000000041 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5EE900000000000000000072,
+				5EE900000000000000000073,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5EE900000000000000000074 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		5EE900000000000000000075 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		5EE900000000000000000042 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5EE900000000000000000074,
+				5EE900000000000000000075,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+	};
+	rootObject = 5EE900000000000000000060;
+}
